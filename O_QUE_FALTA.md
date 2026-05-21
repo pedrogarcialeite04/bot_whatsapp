@@ -47,7 +47,7 @@ Itens que, se ignorados, geram incidente, perda de dados ou rejeição em audito
 
 | Item | Situação | Ação |
 |------|----------|------|
-| Git inicializado | ❌ Não detectado `.git` no projeto | `git init`, `.gitignore` (`.env`, `__pycache__`, volumes), primeiro commit |
+| Git inicializado | ✅ [bot_whatsapp](https://github.com/pedrogarcialeite04/bot_whatsapp) | Manter `.env` fora do repo; não commitar secrets |
 | Secrets no repositório | ⚠️ Risco | Garantir que `.env` nunca seja commitado; usar secrets do provedor (Railway, Fly, etc.) |
 | Rotação de tokens | ❌ Não documentado | Procedimento para rotacionar `WHATSAPP_ACCESS_TOKEN` e `GROQ_API_KEY` |
 
